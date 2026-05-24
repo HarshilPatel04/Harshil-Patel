@@ -21,8 +21,7 @@ security alerts to non-expert business owners via Telegram.
 - CCNA
 - Cloud Computing Certificate  
 - TryHackMe Pre Security (completed)
-- Splunk Fundamentals 1 (in progress)
-- CompTIA Security+ (planned)
+- TryHackMe SOC level 1 (in progress)
 
 ## Featured Projects
 
